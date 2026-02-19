@@ -24,4 +24,10 @@ public class InventoryTracker {
     return currentStock > minThreshold;
 }
 
+    public void alertLowStock(int currentStock, int minThreshold) {
+    if (currentStock <= minThreshold) {
+        System.out.println("Alert: Low stock for " + productId);
+    }
+}
+
 }
