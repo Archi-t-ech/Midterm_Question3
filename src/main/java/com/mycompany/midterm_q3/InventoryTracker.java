@@ -19,4 +19,9 @@ public class InventoryTracker {
     public String getProductId() {
         return productId;
     }
+    
+    public boolean checkStockLevel(int currentStock, int minThreshold) {
+    return currentStock > minThreshold;
+}
+
 }
